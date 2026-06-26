@@ -1,0 +1,5 @@
+[26/6, 2:53 p.m.] ☻ivana ☻: Linux localhost  6.689-android15-8-abA055MUBSIDZEI-4k#1
+[26/6, 2:57 p.m.] ☻ivana ☻: SMPPREEMPT web may20 14:50:06 UTC  2026 aarch64 Android
+[26/6, 3:02 p.m.] ☻ivana ☻: la información que muestra cada Comando es información detallada de la memoria o discos dice la versión exacta del núcleo y del sistema operativo y  Eso sirve para planificar y actualizar el software y verificar la compatibilidad de controladores físicos
+[26/6, 3:05 p.m.] ☻ivana ☻: Es útil conocer la información para poder estar pendiente de las fallas y optimizar el rendimiento y garantizar la seguridad
+
